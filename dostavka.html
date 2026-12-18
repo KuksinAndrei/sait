@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Доставка и оплата</title>
+     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="1.html">
+    <link rel="shortcut icon" href="images/logo.jpeg" type="image/x-icon">
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap" rel="stylesheet">
+</head>
+<body class="html_2">
+<button class="strelka" id="strelka">↑</button>
+<!--Секция Шапка-->
+    <div class="green-bar"> 
+    <span> Маленькие герои. Большие приключения.</span>
+     <span class="omsk">омск · Ежедневно 10:00–20:00</span>
+    </div>
+    <header class="citata">
+        <div class="shapka">Перевоплощайся</div>
+        <nav class="menu">
+            <a class="menu_a" href="1.html">Главная</a>
+            <a class="menu_a" href="katalog.html">Каталог</a>
+            <a class="menu_a" href="kakrab.html">Как это работает</a>
+            <a class="menu_a" href="dostavka.html">доставка и оплата</a>
+            <a class="menu_a" href="kontakt.html">Контакты</a>
+        </nav>
+        <div class="icons_shapka">
+            <a href="#izbranoe"><img src="images/Избранное.png" alt=""></a>
+            <a href="#korzina"><img src="images/Корзина.png" alt=""></a>
+        </div>
+    </header>
+     <div class="izbran" id="izbranoe">
+        <a class="izbran_panel" href="#zakrit"></a>
+        <aside class="izbran_panel_infa">
+            <div class="izbran_panel_1">
+                <h3>Избранное</h3>
+            </div>
+            <div class="izbran_panel_kartinki">
+                <p>Здесь будут ваши любимые костюмы.</p>
+
+                <div class="kartinka" data-name="Лесная фея" hidden>
+                     <img src="images/Лесная фея.png" alt="">
+                     <div class="kartinka_infa"><b>Лесная фея</b><br>1 200 ₽ / 3 дня</div>
+                </div>
+                <div class="kartinka" data-name="Маленький дракон" hidden>
+                     <img src="images/Маленький дракон.png" alt="">
+                     <div class="kartinka_infa"><b>Маленький дракон</b><br>900 ₽ / 3 дня</div>
+                </div>
+                <div class="kartinka" data-name="Храбрый рыцарь" hidden>
+                    <img src="images/Храбрый рыцарь.png" alt="">
+                    <div class="kartinka_infa"><b>Храбрый рыцарь</b><br>1 100 ₽ / 3 дня</div>
+                </div>
+                <div class="kartinka" data-name="Рыжая лисичка" hidden>
+                    <img src="images/Рыжая лисичка.png" alt="">
+                    <div class="kartinka_infa"><b>Рыжая лисичка</b><br>800 ₽ / 3 дня</div>
+                </div>
+            </div>
+        </aside>
+    </div>
+
+    <div class="izbran" id="korzina">
+         <a class="izbran_panel" href="#zakrit"></a>
+         <aside class="izbran_panel_infa">
+            <div class="izbran_panel_1">
+                <h3>Корзина</h3>
+            </div>
+            <div class="izbran_panel_kartinki" id="spisok"></div>
+            <div class="korzina_nizu">
+                <b>Итого: <span id="itogo">0</span> ₽</b>
+                <button id="ochistit">Очистить</button>
+            </div>
+        </aside>
+    </div>
+    
+<!--Секция 1-->
+    <section class="Dostavka_str1">
+        <div class="Dostavka_str1_silka"> 
+            <a href="1.html">Главная</a> / <span>Доставка и оплата</span>
+        </div>
+        <div class="Dostavka_str1_text">
+            <h2>Костюм — вовремя. <br>Условия — без сюрпризов.</h2>
+            <p>Заберите образ в студии или закажите доставку по Омску.</p>
+        </div>
+    </section>
+<!--Секция 2-->
+    <section class="Dostavka_str2">
+        <div class="Dostavka_str2_text1">
+            <p class="Dostavka_str2_text1_p1">01 / САМОВЫВОЗ</p>
+            <h2 class="Dostavka_str2_text1_h2">Загляните в студию</h2>
+            <p class="Dostavka_str2_text1_p2">Омкс · ежедневно 10:00–20:00</p>
+            <p class="Dostavka_str2_text1_p3">Заберите костюм лично. Перед визитом согласуем <br>время, уточним размер и подготовим ваш заказ.</p>
+            <p class="Dostavka_str2_text1_p4">Адрес и детали визита уточните в переписке.</p>
+        </div>
+        <div class="Dostavka_str2_text2">
+            <p class="Dostavka_str2_text1_p1">02 / КУРЬЕР</p>
+            <h2 class="Dostavka_str2_text1_h2">Привезём к празднику</h2>
+            <p class="Dostavka_str2_text1_p2">Доставка по Омску</p>
+            <p class="Dostavka_str2_text1_p3">Укажите адрес и дату праздника при бронировании. <br> Стоимость и время доставки подтвердим заранее.</p>
+            <p class="Dostavka_str2_text1_p4">Условия обратной доставки обсудим отдельно.</p>
+        </div>
+    </section>
+<!--Секция 3-->
+    <section class="Dostavka_str3">
+        <h1>Оплата и залог</h1>
+        <p class="Dostavka_str3_1">Сначала согласуем детали — затем подтвердим бронирование.</p>
+        <div class="Dostavka_str3_text"> 
+            <h2>Стоимость аренды</h2>  
+            <p>Цена указана в карточке костюма за 3 дня. Более долгий срок согласуем отдельно.</p>
+        </div>
+        <div class="Dostavka_str3_text">
+            <h2>Как оплатить</h2>
+            <p>Способ и порядок оплаты уточним при подтверждении заказа.</p>
+        </div>
+        <div class="Dostavka_str3_text">
+            <h2>Залог</h2>
+            <p>Необходимость и сумму залога, а также условия его возврата сообщим до оплаты.</p>
+        </div>
+    </section>
+<!--Секция 4-->
+    <section class="Dostavka_str4">
+        <div class="Dostavka_str4_text">  
+            <div class="Dostavka_str1_text_h">
+                <h2>Праздник закончился? <br>Просто верните костюм.</h2>
+                <p>Стандартная аренда — 3 дня: заберите накануне, <br>а верните на следующий день после праздника.<br>Стирать и чистить ничего не нужно.</p>
+            </div>
+            <div class="Dostavka_str1_text_hp">
+                <h2>Изменились планы?</h2>
+                <p>Напишите нам заранее,<br>чтобы согласовать новый срок <br>и способ возврата.</p>
+
+                <div class="Dostavka_str1_knopka"><a href="https://web.telegram.org/a/#1976436735">Обсудить детали  →</a></div>
+            </div>
+        </div>
+    </section>
+<!--последняя секция-->
+      <section class="str6">
+            <div class="str6_vse">
+                <div class="str6_text">
+                    <div class="str6_logo">
+                        <a href="/">перевоплощайся</a>
+                        <p>Костюмы на время.<br>Воспоминания — навсегда.</p>
+                    </div>
+                    <div class="str6_info">
+                        <h2>КАТАЛОГ</h2>
+                        <p>Принцессы и феи<br>Зверята<br>Супергерои</p>
+                    </div>
+                    <div class="str6_info">
+                        <h2>РОДИТЕЛЯМ</h2>
+                        <p>Условия аренды<br>Доставка и оплата<br>Вопросы и ответы</p>
+                    </div>
+                    <div class="str6_info">
+                        <h2>МЫ РЯДОМ</h2>
+                        <a href="/">Написать в Telegram  →</a>
+                        <p>Омск<br>Ежедневно 10:00–20:00</p>
+                    </div>
+                </div>
+                <div class="str6_conf">
+                    <p>© 2026 Перевоплощайся</p>
+                    <a href="/">Политика конфиденциальности</a>
+                </div>
+            </div>
+        </section>
+<script src="script.js"></script>
+</body>
+</html>

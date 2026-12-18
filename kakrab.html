@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Как это работает</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="1.html">
+    <link rel="shortcut icon" href="images/logo.jpeg" type="image/x-icon">
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap" rel="stylesheet">
+</head>
+<body class="html_3">
+<button class="strelka" id="strelka">↑</button>
+<!--Секция Шапка-->
+    <div class="green-bar"> 
+    <span> Маленькие герои. Большие приключения.</span>
+     <span class="omsk">омск · Ежедневно 10:00–20:00</span>
+    </div>
+    <header class="citata">
+        <div class="shapka">Перевоплощайся</div>
+        <nav class="menu">
+            <a class="menu_a" href="1.html">Главная</a>
+            <a class="menu_a" href="katalog.html">Каталог</a>
+            <a class="menu_a" href="kakrab.html">Как это работает</a>
+            <a class="menu_a" href="dostavka.html">доставка и оплата</a>
+            <a class="menu_a" href="kontakt.html">Контакты</a>
+        </nav>
+         <div class="icons_shapka">
+           <a href="#izbranoe"><img src="images/Избранное.png" alt=""></a>
+            <a href="#korzina"><img src="images/Корзина.png" alt=""></a>
+        </div>
+    </header>
+     <div class="izbran" id="izbranoe">
+        <a class="izbran_panel" href="#zakrit"></a>
+        <aside class="izbran_panel_infa">
+            <div class="izbran_panel_1">
+                <h3>Избранное</h3>
+            </div>
+            <div class="izbran_panel_kartinki">
+                <p>Здесь будут ваши любимые костюмы.</p>
+
+                <div class="kartinka" data-name="Лесная фея" hidden>
+                     <img src="images/Лесная фея.png" alt="">
+                     <div class="kartinka_infa"><b>Лесная фея</b><br>1 200 ₽ / 3 дня</div>
+                </div>
+                <div class="kartinka" data-name="Маленький дракон" hidden>
+                     <img src="images/Маленький дракон.png" alt="">
+                     <div class="kartinka_infa"><b>Маленький дракон</b><br>900 ₽ / 3 дня</div>
+                </div>
+                <div class="kartinka" data-name="Храбрый рыцарь" hidden>
+                    <img src="images/Храбрый рыцарь.png" alt="">
+                    <div class="kartinka_infa"><b>Храбрый рыцарь</b><br>1 100 ₽ / 3 дня</div>
+                </div>
+                <div class="kartinka" data-name="Рыжая лисичка" hidden>
+                    <img src="images/Рыжая лисичка.png" alt="">
+                    <div class="kartinka_infa"><b>Рыжая лисичка</b><br>800 ₽ / 3 дня</div>
+                </div>
+            </div>
+        </aside>
+    </div>
+
+    <div class="izbran" id="korzina">
+         <a class="izbran_panel" href="#zakrit"></a>
+         <aside class="izbran_panel_infa">
+            <div class="izbran_panel_1">
+                <h3>Корзина</h3>
+            </div>
+            <div class="izbran_panel_kartinki" id="spisok"></div>
+            <div class="korzina_nizu">
+                <b>Итого: <span id="itogo">0</span> ₽</b>
+                <button id="ochistit">Очистить</button>
+            </div>
+        </aside>
+    </div>
+    
+<!--1 секция-->
+    <section class="kakrab_str1">
+        <div class="kakrab_str1_silka">
+        <a href="1.html">Главная</a>/<span> Как это работает</span>
+        </div>
+        <div class="kakrab_str1_text">
+            <p class="kakrab_str1_text_p">КОСТЮМ НА ВРЕМЯ. РАДОСТЬ — НАДОЛГО.</p>
+            <H2 class="kakrab_str1_text_h">Большое приключение.<br>Четыре простых шага.</H2>
+            <p class="kakrab_str1_text_pp">Выберите образ, забронируйте дату и наслаждайтесь<br>праздником. О чистоте костюма позаботимся мы.</p>
+            <a class="kakrab_str1_text_a" href="katalog.html">Выбрать костюм  →</a>
+        </div>
+        <div class="kakrab_str1_f">
+            <img class="kakrab_str1_foto" src="images/дети.png" alt="">
+        </div>
+    </section>
+<!--2 секция-->
+    <section class="str3"> 
+        <h2 class="str3_opisan_citati">Праздник — ваш. Заботы — наши.</h2> 
+        <p class="str3_opisan">Четыре простых шага до нового приключения</p>
+        <div class="str3_info">
+            <div class="str3_numer">
+                <span class="str3_numer1">01</span>
+                <h4>Выберите героя</h4>
+                <p>Найдите тот самый костюм. <br>Подскажем размер и комплектацию.</br></p>
+            </div>
+            <div class="str3_numer">
+                <span class="str3_numer1">02</span>
+                <h4>Забронируйте дату</h4>
+                <p>Укажите день праздника. <br>Аренда на 3 дня — без спешки.</br></p>
+            </div>
+            <div class="str3_numer">
+                <span class="str3_numer1">03</span>
+                <h4>Получите костюм</h4>
+                <p>Заберите в студии или оформите <br>доставку по Омску.</br></p>
+            </div>
+            <div class="str3_numer">
+                <span class="str3_numer1">04</span>
+                <h4>Верните после праздникам</h4>
+                <p>Просто отдайте костюм нам.<br>Стирку и чистку берём на себя.</br></p>
+            </div>
+     </section>
+<!--3 секция-->
+     <section class="kakrab_str4">
+        <h1>Всё продумано для родителей</h1>
+        <div class="kakrab_str4_text">
+            <div class="kakrab_str4_text1">
+                <span class="kakrab_str4_s">01 / РАЗМЕР</span>
+                <h2 class="kakrab_str4_h">Чтобы было удобно</h2>
+                <p class="kakrab_str4_p">Ориентируйтесь на рост ребёнка, <br>а не только на возраст. Поможем<br>подобрать размер и комплектацию.</p>
+            </div>
+            <div class="kakrab_str4_text2">
+                <span class="kakrab_str4_s">02 / СРОК</span>
+                <h2 class="kakrab_str4_h">Три дня без спешки</h2>
+                <p >Заберите накануне праздника, <br>а верните на следующий день.<br>Более долгий срок обсудим отдельно.</p>
+            </div>
+            <div class="kakrab_str4_text1">
+                <span class="kakrab_str4_s">03 / ЧИСТКА</span>
+                <h2 class="kakrab_str4_h">Просто верните костюм</h2>
+                <p class="kakrab_str4_p">Не нужно стирать или гладить его.<br>Бережную чистку после каждой<br>аренды мы берём на себя.</p>
+            </div>
+        </div>
+     </section>
+<!--4 секция-->
+      <section class="str5">
+            <div class="str5_text">
+                <div> 
+                    <h2>Родители спрашивают</h2>
+                    <p>А мы отвечаем — чтобы ничто <br>не отвлекало от праздника.</br></p>
+                    <a href="https://web.telegram.org/a/#1976436735">Задать свой вопрос  →</a>
+                </div>
+            </div>
+            <div class="str5_vopros">
+                <details class="str5_vopros1">
+                    <summary class="str5_vopros2">На сколько дней можно взять костюм?</summary>
+                    <p class="str5_otvet">Стандартная аренда — 3 дня: заберите накануне праздника,<br>а верните на следующий день. Нужно дольше? Обсудим</p>
+                </details>
+                <details class="str5_vopros1">
+                    <summary class="str5_vopros2">Нужно ли стирать костюм перед возвратом?</summary>
+                    <p class="str5_otvet">Нет, стирку и чистку мы берём на себя.</p>
+                </details>
+                <details class="str5_vopros1">
+                    <summary class="str5_vopros2">Как выбрать правильный размер?</summary>
+                    <p class="str5_otvet">Ориентируйтесь на рост ребёнка — он указан в каждой карточке. Подскажем, если сомневаетесь.</p>
+                </details>
+                <details class="str5_vopros1">
+                    <summary class="str5_vopros2">Есть ли залог и как его вернуть?</summary>
+                    <p class="str5_otvet">Залог возвращается сразу после проверки костюма при возврате.</p>
+                </details>
+            </div>
+        </section>
+<!--последяя секция-->
+      <section class="str6">
+            <div class="str6_vse">
+                <div class="str6_text">
+                    <div class="str6_logo">
+                        <a href="/">перевоплощайся</a>
+                        <p>Костюмы на время.<br>Воспоминания — навсегда.</p>
+                    </div>
+                    <div class="str6_info">
+                        <h2>КАТАЛОГ</h2>
+                        <p>Принцессы и феи<br>Зверята<br>Супергерои</p>
+                    </div>
+                    <div class="str6_info">
+                        <h2>РОДИТЕЛЯМ</h2>
+                        <p>Условия аренды<br>Доставка и оплата<br>Вопросы и ответы</p>
+                    </div>
+                    <div class="str6_info">
+                        <h2>МЫ РЯДОМ</h2>
+                        <a href="/">Написать в Telegram  →</a>
+                        <p>Омск<br>Ежедневно 10:00–20:00</p>
+                    </div>
+                </div>
+                <div class="str6_conf">
+                    <p>© 2026 Перевоплощайся</p>
+                    <a href="/">Политика конфиденциальности</a>
+                </div>
+            </div>
+        </section>
+<script src="script.js"></script>
+</body>
+</html>

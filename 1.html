@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Перевоплощайся — магазин костюмов</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="images/logo.jpeg" type="image/x-icon">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap" rel="stylesheet">
+</head>
+<body class="html_1">
+<button class="strelka" id="strelka">↑</button>
+<!--страница 1-->
+    <div class="green-bar"> 
+    <span> Маленькие герои. Большие приключения.</span>
+     <span class="omsk">омск · Ежедневно 10:00–20:00</span>
+    </div>
+    <header class="citata">
+        <div class="shapka">Перевоплощайся</div>
+        <nav class="menu">
+            <a class="menu_a" href="1.html">Главная</a>
+            <a class="menu_a" href="katalog.html">Каталог</a>
+            <a class="menu_a" href="kakrab.html">Как это работает</a>
+            <a class="menu_a" href="dostavka.html">доставка и оплата</a>
+            <a class="menu_a" href="kontakt.html">Контакты</a>
+        </nav>
+        <div class="icons_shapka">
+            <a href="#izbranoe"><img src="images/Избранное.png" alt=""></a>
+            <a href="#korzina"><img src="images/Корзина.png" alt=""></a>
+        </div>
+    </header>
+
+    <div class="izbran" id="izbranoe">
+        <a class="izbran_panel" href="#zakrit"></a>
+        <aside class="izbran_panel_infa">
+            <div class="izbran_panel_1">
+                <h3>Избранное</h3>
+            </div>
+            <div class="izbran_panel_kartinki">
+                <p>Здесь будут ваши любимые костюмы.</p>
+                <div class="kartinka" data-name="Лесная фея" hidden>
+                     <img src="images/Лесная фея.png" alt="">
+                     <div class="kartinka_infa"><b>Лесная фея</b><br>1 200 ₽ / 3 дня</div>
+                </div>
+                <div class="kartinka" data-name="Маленький дракон" hidden>
+                     <img src="images/Маленький дракон.png" alt="">
+                     <div class="kartinka_infa"><b>Маленький дракон</b><br>900 ₽ / 3 дня</div>
+                </div>
+                <div class="kartinka" data-name="Храбрый рыцарь" hidden>
+                    <img src="images/Храбрый рыцарь.png" alt="">
+                    <div class="kartinka_infa"><b>Храбрый рыцарь</b><br>1 100 ₽ / 3 дня</div>
+                </div>
+                <div class="kartinka" data-name="Рыжая лисичка" hidden>
+                    <img src="images/Рыжая лисичка.png" alt="">
+                    <div class="kartinka_infa"><b>Рыжая лисичка</b><br>800 ₽ / 3 дня</div>
+                </div>
+            </div>
+        </aside>
+    </div>
+
+    <div class="izbran" id="korzina">
+         <a class="izbran_panel" href="#zakrit"></a>
+         <aside class="izbran_panel_infa">
+            <div class="izbran_panel_1">
+                <h3>Корзина</h3>
+            </div>
+            <div class="izbran_panel_kartinki" id="spisok"></div>
+            <div class="korzina_nizu">
+                <b>Итого: <span id="itogo">0</span> ₽</b>
+                <button id="ochistit">Очистить</button>
+            </div>
+        </aside>
+    </div>
+    
+    <main class="st">
+<!--страница 1.1-->
+        <section class="str"> 
+            <div class="str_contetnt">
+                <div class="str_text">
+                    <p class="str_title1">КОСТЮМ НА ПРАЗДНИК — ВПЕЧАТЛЕНИЯ НАВСЕГДА </p>
+                    <p class="str_title6">Пора в сказку! ✦</p>
+                    <h1 class="str_title2">Сегодня — рыцарь. <Br>Завтра — дракон!</Br></h1>
+                    <p class="str_title3">Костюмы для маленьких мечтателей от 1 до 12 лет. <Br> Берите напрокат, а волшебные моменты</Br> оставляйте себе.</p>
+                    <p class="str_title4"> от 700 ₽ / 3 дня</p>
+                    <p class="str_title5">Без покупки на один раз. С заботой о планете.</p>
+                    <p class="str_title7">Всё уже в комплекте  </p>
+                    <p class="str_title8">Костюм + аксессуары</p>
+                </div>
+                <div class="str_knopka">
+                    <a class="str_knopka1" href="katalog.html">Подобрать костюм  →</a>
+                    <a href="1.html">
+                        <img class="str_knopka2" src="/images/дети.png" alt="">
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section class="info">
+            <div class="info1">
+                <div class="info_1">
+                    <span class="info_2">01</span>
+                    <h4>Чисто и безопасно</h4>
+                    <p>Бережная чистка после каждой аренды</p>
+                </div>
+                 <div class="info_1">
+                    <span class="info_2">02</span>
+                    <h4>Идеально по размеру</h4>
+                    <p>Поможем подобрать по росту</p>
+                </div>
+                <div class="info_1">
+                    <span class="info_2">03</span>
+                    <h4>Без лишних хлопот</h4>
+                    <p>Доставка к дате вашего праздника</p>
+                </div>
+            </div>
+            
+        </section>
+<!--страница 2-->
+        <section class="str2">
+            <div class="str2_text1">
+                <p class="str2_text2">Кем хочется стать?</p>
+                <p class="str2_text3">Для утренника, дня рождения и просто так</p>
+                <a class="str2_text4" href="katalog.html">Весь каталог  →</a>
+            </div>
+            <div class="str2_knopka"> 
+                <a class="str2_knopka2"  href="katalog.html">Все костюмы</a>
+              
+            </div>
+            <div class="str2_sortirovka"> 
+                
+                <select class="str2_filtr1" name="/" id="/">
+                    <option value="1">Популярные сначала  ↓</option>
+                    <option value="2">Сначала дешёвые</option>
+                    <option value="3">Сначала дорогие</option>
+                </select>
+            </div>
+ <!-- карточки товара 2 старица. Фотки-->
+            <div class="str2_cartochki">
+                <div class="str2_cartochki_photo" data-category="Принцессы и феи">
+                    <div class="str2_photo">
+                        <img src="/images/Лесная фея.png" alt="/">
+                        <span class="str2_cartochki_photo1">Хит праздников</span>
+                        <button class="str2_cartochki_like">♡</button>
+                    </div>   
+                    <div class="str2_cartochki_opisanie">3-6 лет · 98-116 см</div>
+                    <h3 class="str2_cartochki_opisanie_h3">Лесная фея</h3>
+                    <p >Платье, крылья и волшебная палочка</p>
+                    <div class="str2_cartochki_price"> 
+                        <div class="str2_cartochki_cena" 1>1 200 ₽ <smail>/ 3 дня</smail></div>
+                        <button class="str2_cartochki_strelka" data-price="1200">→</button>
+                    </div>
+                </div>
+            
+             <div class="str2_cartochki">
+                <div class="str2_cartochki_photo" data-category="Сказочные герои">
+                    <div class="str2_photo">
+                        <img src="/images/Маленький дракон.png" alt="/">
+                        <span class="str2_cartochki_photo1">Очень мягкий</span>
+                        <button class="str2_cartochki_like" >♡</button>
+                    </div>   
+                    <div class="str2_cartochki_opisanie">2–5 лет · 92–110 см</div>
+                    <h3 class="str2_cartochki_opisanie_h3">Маленький дракон</h3>
+                    <p>Комбинезон с крыльями и капюшоном</p>
+                    <div class="str2_cartochki_price"> 
+                        <div class="str2_cartochki_cena" 1>900 ₽<smail>/ 3 дня</smail></div>
+                        <button class="str2_cartochki_strelka" data-price="900">→</button>
+                    </div>
+                </div>
+           
+             <div class="str2_cartochki">
+                <div class="str2_cartochki_photo">
+                    <div class="str2_photo">
+                        <img src="/images/Храбрый рыцарь.png" alt="/">
+                        <button class="str2_cartochki_like">♡</button>
+                    </div>   
+                    <div class="str2_cartochki_opisanie">4–8 лет · 104–128 см</div>
+                    <h3 class="str2_cartochki_opisanie_h3">Храбрый рыцарь</h3>
+                    <p>Туника, плащ, щит и мягкий меч</p>
+                    <div class="str2_cartochki_price"> 
+                        <div class="str2_cartochki_cena" 1>1 100 ₽ <smail>/ 3 дня</smail></div>
+                        <button class="str2_cartochki_strelka" data-price="1100">→</button>
+                    </div>
+                </div>
+            
+             <div class="str2_cartochki">
+                <div class="str2_cartochki_photo">
+                    <div class="str2_photo">
+                        <img src="/images/Рыжая лисичка.png" alt="/">
+                        <button class="str2_cartochki_like">♡</button>
+                    </div>   
+                    <div class="str2_cartochki_opisanie">2–6 лет · 92–116 см</div>
+                    <h3 class="str2_cartochki_opisanie_h3">Рыжая лисичка</h3>
+                    <p>Платье, ушки и пушистый хвост</p>
+                    <div class="str2_cartochki_price"> 
+                        <div class="str2_cartochki_cena" 1>800 ₽ <smail>/ 3 дня</smail></div>
+                        <button class="str2_cartochki_strelka" data-price="800">→</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+             <div class="str2_knopka_niz"> 
+                 <a class="str2_knopka_niz1" href="katalog.html">Посмотреть все костюмы  →</a>
+             </div>
+
+<!--страница 3-->
+     <section class="str3"> 
+        <h2 class="str3_opisan_citati">Праздник — ваш. Заботы — наши.</h2> 
+        <p class="str3_opisan">Четыре простых шага до нового приключения</p>
+
+        <div class="str3_info">
+            <div class="str3_numer">
+                <span class="str3_numer1">01</span>
+                <h4>Выберите героя</h4>
+                <p>Найдите тот самый костюм. <br>Подскажем размер и комплектацию.</br></p>
+            </div>
+            <div class="str3_numer">
+                <span class="str3_numer1">02</span>
+                <h4>Забронируйте дату</h4>
+                <p>Укажите день праздника. <br>Аренда на 3 дня — без спешки.</br></p>
+            </div>
+            <div class="str3_numer">
+                <span class="str3_numer1">03</span>
+                <h4>Получите костюм</h4>
+                <p>Заберите в студии или оформите <br>доставку по Омску.</br></p>
+            </div>
+            <div class="str3_numer">
+                <span class="str3_numer1">04</span>
+                <h4>Верните после праздникам</h4>
+                <p>Просто отдайте костюм нам.<br>Стирку и чистку берём на себя.</br></p>
+            </div>
+        </section>
+<!--страница 4-->
+        <section class="str4">
+            <div class="str4_zapisi">
+                <div class="str4_zapisi_1">
+                    <p>НЕ ЗНАЕТЕ, КОГО ВЫБРАТЬ?</p>
+                    <h2>У каждого ребёнка <br>есть свой супергерой</br></h2>
+                </div>
+                <div class="str4_zapisi_2">
+                    <p>Расскажите о празднике — предложим образы, <br>поможем с размером и подберём аксессуары.</br></p>
+                    <a class="str4_knopka" href="https://web.telegram.org/a/#1976436735">Помогите с выбором  →</a>
+                </div>
+                <div class="str4_zapisi_3">
+                    <p>Фея, дракон <br>или кто-то</br>совсем другой?</br></p>
+                </div>
+            </div>
+        </section>
+<!--страница 5-->
+        <section class="str5">
+            <div class="str5_text">
+                <div> 
+                    <h2>Родители спрашивают</h2>
+                    <p>А мы отвечаем — чтобы ничто <br>не отвлекало от праздника.</br></p>
+                    <a href="https://web.telegram.org/a/#1976436735">Задать свой вопрос  →</a>
+                </div>
+            </div>
+            <div class="str5_vopros">
+                <details class="str5_vopros1">
+                    <summary class="str5_vopros2">На сколько дней можно взять костюм?</summary>
+                    <p class="str5_otvet">Стандартная аренда — 3 дня: заберите накануне праздника,<br>а верните на следующий день. Нужно дольше? Обсудим</p>
+                </details>
+                <details class="str5_vopros1">
+                    <summary class="str5_vopros2">Нужно ли стирать костюм перед возвратом?</summary>
+                    <p class="str5_otvet">Нет, стирку и чистку мы берём на себя.</p>
+                </details>
+                <details class="str5_vopros1">
+                    <summary class="str5_vopros2">Как выбрать правильный размер?</summary>
+                    <p class="str5_otvet">Ориентируйтесь на рост ребёнка — он указан в каждой карточке. Подскажем, если сомневаетесь.</p>
+                </details>
+                <details class="str5_vopros1">
+                    <summary class="str5_vopros2">Есть ли залог и как его вернуть?</summary>
+                    <p class="str5_otvet">Залог возвращается сразу после проверки костюма при возврате.</p>
+                </details>
+            </div>
+        </section>
+<!--страница 6-->
+        <section class="str6">
+            <div class="str6_vse">
+                <div class="str6_text">
+                    <div class="str6_logo">
+                        <a href="/">перевоплощайся</a>
+                        <p>Костюмы на время.<br>Воспоминания — навсегда.</p>
+                    </div>
+                    <div class="str6_info">
+                        <h2>КАТАЛОГ</h2>
+                        <p>Принцессы и феи<br>Зверята<br>Супергерои</p>
+                    </div>
+                    <div class="str6_info">
+                        <h2>РОДИТЕЛЯМ</h2>
+                        <p>Условия аренды<br>Доставка и оплата<br>Вопросы и ответы</p>
+                    </div>
+                    <div class="str6_info">
+                        <h2>МЫ РЯДОМ</h2>
+                        <a href="https://web.telegram.org/a/#1976436735">Написать в Telegram  →</a>
+                        <p>Омск<br>Ежедневно 10:00–20:00</p>
+                    </div>
+                </div>
+                <div class="str6_conf">
+                    <p>© 2026 Перевоплощайся</p>
+                    <a href="https://policies.google.com/privacy?hl=ru&client_theme=dark">Политика конфиденциальности</a>
+                </div>
+            </div>
+        </section>
+    </section>
+    </main>
+
+<script src="script.js"></script>
+</body>
+</html>

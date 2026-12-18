@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Контакты</title>
+     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="1.html">
+    <link rel="shortcut icon" href="images/logo.jpeg" type="image/x-icon">
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap" rel="stylesheet">
+</head>
+<body class="html_5">
+<button class="strelka" id="strelka">↑</button>
+<!--секция шапка-->    
+    <div class="green-bar"> 
+    <span> Маленькие герои. Большие приключения.</span>
+     <span class="omsk">омск · Ежедневно 10:00–20:00</span>
+    </div>
+    <header class="citata">
+        <div class="shapka">Перевоплощайся</div>
+        <nav class="menu">
+            <a class="menu_a" href="1.html">Главная</a>
+            <a class="menu_a" href="katalog.html">Каталог</a>
+            <a class="menu_a" href="kakrab.html">Как это работает</a>
+            <a class="menu_a" href="dostavka.html">доставка и оплата</a>
+            <a class="menu_a" href="kontakt.html">Контакты</a>
+        </nav>
+         <div class="icons_shapka">
+            <a href="#izbranoe"><img src="images/Избранное.png" alt=""></a>
+            <a href="#korzina"><img src="images/Корзина.png" alt=""></a>
+        </div>
+    </header>
+    <div class="izbran" id="izbranoe">
+        <a class="izbran_panel" href="#zakrit"></a>
+        <aside class="izbran_panel_infa">
+            <div class="izbran_panel_1">
+                <h3>Избранное</h3>
+            </div>
+            <div class="izbran_panel_kartinki">
+                <p>Здесь будут ваши любимые костюмы.</p>
+
+                <div class="kartinka" data-name="Лесная фея" hidden>
+                     <img src="images/Лесная фея.png" alt="">
+                     <div class="kartinka_infa"><b>Лесная фея</b><br>1 200 ₽ / 3 дня</div>
+                </div>
+                <div class="kartinka" data-name="Маленький дракон" hidden>
+                     <img src="images/Маленький дракон.png" alt="">
+                     <div class="kartinka_infa"><b>Маленький дракон</b><br>900 ₽ / 3 дня</div>
+                </div>
+                <div class="kartinka" data-name="Храбрый рыцарь" hidden>
+                    <img src="images/Храбрый рыцарь.png" alt="">
+                    <div class="kartinka_infa"><b>Храбрый рыцарь</b><br>1 100 ₽ / 3 дня</div>
+                </div>
+                <div class="kartinka" data-name="Рыжая лисичка" hidden>
+                    <img src="images/Рыжая лисичка.png" alt="">
+                    <div class="kartinka_infa"><b>Рыжая лисичка</b><br>800 ₽ / 3 дня</div>
+                </div>
+            </div>
+        </aside>
+    </div>
+
+    <div class="izbran" id="korzina">
+         <a class="izbran_panel" href="#zakrit"></a>
+         <aside class="izbran_panel_infa">
+            <div class="izbran_panel_1">
+                <h3>Корзина</h3>
+            </div>
+            <div class="izbran_panel_kartinki" id="spisok"></div>
+            <div class="korzina_nizu">
+                <b>Итого: <span id="itogo">0</span> ₽</b>
+                <button id="ochistit">Очистить</button>
+            </div>
+        </aside>
+    </div>
+<!--1 секция-->    
+    <section class="kontakt_str1">
+        <div class="kontakt_str1_vkladka"> 
+            <a href="1.html">Главная</a> / <span>Контакты</span>
+        </div>
+        <div class="kontakt_str1_text">
+            <h2>Давайте придумаем <br>ваш следующий праздник.</h2>
+            <p>Поможем с образом, размером и всеми деталями аренды.</p>
+        </div>
+    </section>
+<!--2 секция--> 
+    <section class="kontakt_str2">
+        <div class="kontakt_str2_text1">
+            <span>МЫ НА СВЯЗИ</span>
+            <h2>Начните с «Здравствуйте!»</h2>
+            <p>Расскажите, какой праздник вы готовите. <br>Подберём костюм и уточним свободные даты.</p>
+            <div class="kontakt_str2_knopka1"> <a class="kontakt_str2_knopka" href="https://web.telegram.org/a/#1976436735">Написать в Telegram →</a> </div> 
+        </div>
+
+        <div class="kontakt_str1_text2">
+            <span>ЗАГЛЯНИТЕ К НАМ</span>
+            <h2>Омск</h2>
+            <h1>Ежедневно 10:00–20:00</h1>
+            <p>Перед визитом напишите нам: <br>согласуем время и сообщим <br>точный адрес студии.</p>
+        </div>
+    </section>
+<!--3 секция--> 
+    <section class="kontakt_str3">
+        <div class="kontakt_str3_text">
+             <h2>Что поможет подобрать костюм?</h2>
+             <p>Всего три детали — и мы сможем предложить подходящий образ.</p>
+        </div>
+        <div class="kontakt_str3_info"> 
+            <div class="kontakt_str3_info1">
+                 <div class="kontakt_str3_01"><span>01</span></div>
+                 <h2>Дата праздника</h2>
+                 <p>Проверим доступность образа <br>и согласуем дни аренды.</p>
+            </div>
+            <div class="kontakt_str3_info1">
+                <div class="kontakt_str3_01"><span>02</span></div>
+                <h2>Рост ребёнка</h2>
+                <p>Уточним размер, чтобы было <br>удобно играть и веселиться.</p>
+            </div>
+            <div class="kontakt_str3_info1">
+                <div class="kontakt_str3_01"><span>03</span></div>
+                <h2>Любимый герой</h2>
+                <p>Расскажите о пожеланиях<br>или пришлите образ из каталога.</p>
+            </div>
+        </div>
+    </section>
+<!--4 секция-->  
+    <section class="kontakt_str4">
+        <div class="kontakt_str4_text">
+            <h2>А пока — познакомьтесь<br>с нашими героями</h2>
+            <p>Феи, драконы, рыцари и зверята уже ждут своего праздника.</p>
+        </div>
+        <a class="kontakt_str4_knopka" href="katalog.html">Перейти в каталог →</a>
+    </section>
+<!--Последняя секция-->    
+     <section class="str6">
+            <div class="str6_vse">
+                <div class="str6_text">
+                    <div class="str6_logo">
+                        <a href="/">перевоплощайся</a>
+                        <p>Костюмы на время.<br>Воспоминания — навсегда.</p>
+                    </div>
+                    <div class="str6_info">
+                        <h2>КАТАЛОГ</h2>
+                        <p>Принцессы и феи<br>Зверята<br>Супергерои</p>
+                    </div>
+                    <div class="str6_info">
+                        <h2>РОДИТЕЛЯМ</h2>
+                        <p>Условия аренды<br>Доставка и оплата<br>Вопросы и ответы</p>
+                    </div>
+                    <div class="str6_info">
+                        <h2>МЫ РЯДОМ</h2>
+                        <a href="/">Написать в Telegram  →</a>
+                        <p>Омск<br>Ежедневно 10:00–20:00</p>
+                    </div>
+                </div>
+                <div class="str6_conf">
+                    <p>© 2026 Перевоплощайся</p>
+                    <a href="/">Политика конфиденциальности</a>
+                </div>
+            </div>
+        </section>
+<script src="script.js"></script>
+</body>
+</html>
